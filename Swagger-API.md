@@ -49,7 +49,7 @@ Enable Swagger plugin in AppHost.cs with:
 
 Compile it. Now you can access swagger UI with:
 
-[http://localost:port/swagger-ui/index.html](http://localost:port/swagger-ui/index.html)
+[http://localhost:port/swagger-ui/index.html](http://localhost:port/swagger-ui/index.html)
 
 or
 
